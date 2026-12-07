@@ -31,8 +31,7 @@ with either merger.
    see below) to the USB stick and install it with the Package Installer.
 2. **Split the game on the PC**: drag the `.pkg` onto `PkgSplitter.exe`, keep the default part size (14000 MB fits a
    16 GB stick), choose your USB drive as the output folder and write part 1.
-3. **Move the part to the PS4**: copy it from the USB drive to `/data/pkg_merger` (for example with PS4 Xplorer or
-   over FTP). Create the folder the first time.
+3. **Move the part to the PS4**: copy it from the USB drive to `/data/pkg_merger`. Create the folder the first time.
 4. Plug the stick back into the PC, let PkgSplitter write the next part, and repeat until all parts are on the PS4.
    You don't have to wait: PKG Merger can start with the parts that are already there and continue when the next one
    arrives.
